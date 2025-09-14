@@ -7,7 +7,7 @@ Aplikasi dibangun menggunakan **PostgreSQL** sebagai sistem basis data dan **Pyt
 Koneksi antara Python dan PostgreSQL dilakukan dengan library **psycopg2**.  
 
 ## 🐈‍⬛ Fitur utama
-# 👨‍💼 Admin
+### 👨‍💼 Admin
 Admin bertanggung jawab atas pengelolaan sistem kafe Rekopi. Fitur yang tersedia:
 - **Login & Logout** untuk masuk/keluar dari sistem.  
 - **Manajemen katalog**: tambah produk baru, ubah harga, ubah status ketersediaan, hapus produk.  
@@ -16,7 +16,7 @@ Admin bertanggung jawab atas pengelolaan sistem kafe Rekopi. Fitur yang tersedia
 - **Pengelolaan pelanggan**: lihat data pelanggan yang terdaftar.  
 - **Keuangan**: input pengeluaran, cek laporan keuangan, lihat laba, cek struk pesanan.  
 
-# 🧑‍🤝‍🧑 Pelanggan
+### 🧑‍🤝‍🧑 Pelanggan
 Pelanggan adalah pengguna yang melakukan pemesanan. Fitur yang tersedia:
 - **Register & Login** untuk membuat dan masuk ke akun pelanggan.  
 - **Pemesanan**: lakukan pesanan produk dari katalog.  
